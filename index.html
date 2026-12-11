@@ -200,49 +200,6 @@
     }
 
     /* ==========================================================
-       HOLYLARP (community)
-       ========================================================== */
-    .holylarp { padding: 64px 0 96px; border-top: 1px solid var(--line); }
-    .holylarp h2 {
-      font-size: clamp(2rem, 6vw, 3rem);
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      margin: 0 0 16px;
-    }
-    .holylarp .desc { color: var(--fg-dim); margin: 0 0 40px; max-width: 60ch; }
-
-    .owners-title {
-      font-family: var(--mono);
-      font-size: 0.8rem;
-      color: var(--fg-dim);
-      margin: 0 0 16px;
-    }
-    .owners { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; padding: 0; margin: 0 0 40px; }
-    .owners li {
-      font-family: var(--mono);
-      font-size: 0.9rem;
-      padding: 8px 16px;
-      border: 1px solid var(--line);
-      border-radius: 4px;
-      transition: border-color 0.2s ease, background 0.2s ease;
-    }
-    .owners li:hover { border-color: rgba(255, 255, 255, 0.4); background: var(--hover-bg); }
-
-    .discord-btn {
-      display: inline-block;
-      font-family: var(--mono);
-      font-size: 0.9rem;
-      padding: 12px 24px;
-      border: 1px solid var(--fg);
-      border-radius: 4px;
-      color: var(--bg);
-      background: var(--fg);
-      transition: background 0.2s ease, color 0.2s ease;
-    }
-    .discord-btn:hover,
-    .discord-btn:focus-visible { background: transparent; color: var(--fg); }
-
-    /* ==========================================================
        CONTACT
        ========================================================== */
     .contact { padding: 64px 0 112px; border-top: 1px solid var(--line); }
@@ -300,7 +257,6 @@
       <a href="#top" class="logo">dxteipx</a>
       <nav class="nav-links" aria-label="Main navigation">
         <a href="#projects">projects</a>
-        <a href="#holylarp">holylarp</a>
         <a href="#contact">contact</a>
         <!-- EDIT: GitHub link -->
         <a href="https://github.com/dxteipx" target="_blank" rel="noopener noreferrer">github ↗</a>
@@ -391,6 +347,18 @@
             </div>
           </li>
 
+          <li class="project">
+            <span class="num">02</span>
+            <div>
+              <p class="domain">discord.gg/JvFQUpjMR</p>
+              <h3>holylarp</h3>
+              <p class="desc">A tools community. Join the discord to find, share and talk about tools. Owned by dxteipx and mekkiww.</p>
+              <div class="project-links">
+                <a class="link" href="https://discord.gg/JvFQUpjMR" target="_blank" rel="noopener noreferrer">join the discord ↗</a>
+              </div>
+            </div>
+          </li>
+
           <!-- Example project card (uncomment and edit to add a project):
           <li class="project">
             <span class="num">01</span>
@@ -408,26 +376,6 @@
       </div>
     </section>
 
-    <!-- ===================== HOLYLARP ===================== -->
-    <section class="holylarp" id="holylarp">
-      <div class="container">
-        <p class="label">// community</p>
-
-        <h2>holylarp.</h2>
-        <p class="desc">a tools community. join the discord to find, share and talk about tools with us.</p>
-
-        <!-- EDIT: owners -->
-        <p class="owners-title">owners</p>
-        <ul class="owners">
-          <li>dxteipx</li>
-          <li>mekkiww</li>
-        </ul>
-
-        <!-- EDIT: Discord invite link -->
-        <a class="discord-btn" href="https://discord.gg/JvFQUpjMR" target="_blank" rel="noopener noreferrer">join the discord ↗</a>
-      </div>
-    </section>
-
     <!-- ===================== CONTACT ===================== -->
     <section class="contact" id="contact">
       <div class="container">
@@ -437,7 +385,6 @@
         <div class="social" style="margin-bottom:0">
           <a class="link" href="https://github.com/dxteipx" target="_blank" rel="noopener noreferrer">github ↗</a>
           <a class="link" href="https://instagram.com/dxteipx" target="_blank" rel="noopener noreferrer">instagram ↗</a>
-          <a class="link" href="https://discord.gg/JvFQUpjMR" target="_blank" rel="noopener noreferrer">holylarp discord ↗</a>
         </div>
       </div>
     </section>
